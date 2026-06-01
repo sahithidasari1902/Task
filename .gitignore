@@ -1,0 +1,10 @@
+db.sqlite3
+__pycache__/
+*.pyc
+*.pyo
+staticfiles/
+.env
+venv/
+*.egg-info/
+dist/
+build/
